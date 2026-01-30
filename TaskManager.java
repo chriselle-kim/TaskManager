@@ -1,7 +1,12 @@
 
+import java.util.ArrayList;
+
 public class TaskManager {
-    public static void main(String[] args) {
-        System.out.println("Welcome to Task Manager!");
-        // Features will be added here in later commits
+    private static ArrayList<String> tasks = new ArrayList<>();
+
+    public static void addTask(String task) {
+        tasks.add(task);
+        System.out.println("Task '" + task + "' added successfully!");
     }
 }
+
